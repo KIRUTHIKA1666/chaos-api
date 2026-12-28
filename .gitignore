@@ -1,0 +1,25 @@
+# Secrets & Environment Variables
+.env
+**/.env
+.env.*
+
+# Python Virtual Environments & Cache
+venv/
+**/venv/
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Node & Frontend Build Outputs
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
